@@ -20,6 +20,7 @@
 - 👨‍💻 All projects: https://portfolio.elzinabrar.com/
 - 💬 Ask me about: **Laravel, React, Next.js, PHP**
 - 📫 Email: **alfati4560@gmail.com**
+- Phone:**+251961392903/904680540**
 - 📄 Resume: https://portfolio.elzinabrar.com/Resume.pdf
 
 ---
