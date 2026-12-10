@@ -18,7 +18,7 @@
 ### 👨‍💻 About Me
 
 - 👨‍💻 All projects: https://portfolio.elzinabrar.com/
-- 💬 Let's Talk about: **Laravel, React, Next.js, PHP**
+- 💬 Let's Talk about: **Laravel,Rust,GO,PHP,React,Next.js**
 - 📫 Email: **alfati4560@gmail.com/profile@abrarali.dev/info@abrarali.dev**
 - Phone:**+251961392903/904680540**
 - 📄 Resume: https://portfolio.elzinabrar.com/Resume.pdf
