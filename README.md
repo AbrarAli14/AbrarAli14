@@ -41,7 +41,7 @@
 ### 🛠️ Languages & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,css,docker,express,figma,flutter,gcp,html,ai,js,laravel,mongodb,mysql,nodejs,photoshop,php,postgres,react,tailwind,ts,vue" />
+  <img src="https://skillicons.dev/icons?i=laravel,rust,go,aws,css,docker,express,figma,flutter,gcp,html,ai,js,mongodb,mysql,nodejs,photoshop,php,postgres,react,tailwind,ts,vue" />
 </p>
 
 ---
