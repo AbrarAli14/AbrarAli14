@@ -8,8 +8,8 @@
 
   <!-- ACTION & SOCIAL BADGES -->
   <p>
-    <a href="https://enset-technology.com">
-      <img src="https://img.shields.io/badge/Enset_Technology-111827?style=for-the-badge&logo=globe&logoColor=38BDF8" alt="Enset Technology" />
+    <a href="https://t.me/amrinaabrar">
+      <img src="https://img.shields.io/badge/Telegram-111827?style=for-the-badge&logo=globe&logoColor=38BDF8" alt="Telegram" />
     </a>
     <a href="https://portfolio.elzinabrar.com/">
       <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Portfolio" />
