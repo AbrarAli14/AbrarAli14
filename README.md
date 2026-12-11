@@ -1,7 +1,7 @@
 <!-- HEADER -->
 <div align="center">
   <h1>Abrar Ali Mussa</h1>
-  <h3>Senior Software Engineer & Co-Founder at <a href="https://enset-technology.com">Enset Technology</a></h3>
+  <h3>Senior Software Engineer </h3>
   <p>
     <code>PHP</code> · <code>Laravel</code> · <code>Go</code> · <code>Rust</code> · <code>Next.js</code> · <code>React</code> · <code>Flutter</code>
   </p>
@@ -30,7 +30,7 @@
 
 ### 👨‍💻 About Me
 
-I am **Abrar Ali Mussa**, a **Senior Software Engineer** (PHP, Laravel, Go, Rust, Next.js) and **Co-Founder of [Enset Technology](https://enset-technology.com)**.
+I am **Abrar Ali Mussa**, a **Senior Software Engineer** (**PHP, Laravel, Go, Rust, Next.js**).
 
 Over more than five years of building production software, I have focused on end-to-end system design, scalable web and mobile platforms, AI-powered tools, and high-reliability API integrations across React, Flutter, MySQL, and SQLite. Alongside enterprise and FinTech engineering, I am an active open-source creator and contributor.
 
@@ -39,10 +39,7 @@ Over more than five years of building production software, I have focused on end
 ### 📬 Contact
 
 <table width="100%">
-  <tr>
-    <td><b>🏢 Company</b></td>
-    <td colspan="3"><a href="https://enset-technology.com">enset-technology.com</a></td>
-  </tr>
+ 
   <tr>
     <td><b>📧 Email</b></td>
     <td><a href="mailto:profile@abrarali.dev">profile@abrarali.dev</a></td>
